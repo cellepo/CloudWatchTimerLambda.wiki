@@ -1,0 +1,1 @@
+See example of extending CloudWatchTimerLambda (from Maven dependency):  https://github.com/cellepo/ConcreteCloudWatchTimerExample
