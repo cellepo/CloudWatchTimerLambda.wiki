@@ -1,23 +1,24 @@
-`CloudWatchTimerLambda` is an `abstract` AWS-Lambda Java base class, available as a Maven dependency:  It is currently only available for installing in a Maven repository manually (i.e: using Maven `install-file`).
+<i>`CloudWatchTimerLambda` is an `abstract` AWS-Lambda Java base class, available as a Maven dependency:  It is currently only available for installing in a Maven repository manually (i.e: using Maven `install-file`).</i>
 ## Detailed Usage
-<i>See example of [steps 1-2 below] extending CloudWatchTimerLambda (from Maven dependency):  https://github.com/cellepo/ConcreteCloudWatchTimerExample
-</i>
+<ul>
+ <li><i>See example of [steps 1-2 below] extending CloudWatchTimerLambda (from Maven dependency): <a href="https://github.com/cellepo/ConcreteCloudWatchTimerExample">https://github.com/cellepo/ConcreteCloudWatchTimerExample</a></i>
+</ul>
 <ol>
+</ul>
  <li>Depend your AWS-Lambda's Maven project on <code>CloudWatchTimerLambda</code> dependency
  <ol>
   <li>Install <a href="https://github.com/cellepo/CloudWatchTimerLambda/releases">CloudWatchTimerLambda jar</a> in repository<br>
    <ul>
     <li>i.e: using <a href="https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html">mvn install:install-file</a>
    </ul>
-  <li>Depend Maven project on <code>CloudWatchTimerLambda</code><br>
-  <code>
-<dependency>
-            <!-- https://github.com/cellepo/CloudWatchTimerLambda/releases -->
-            <groupId>com.filocomune</groupId>
-            <artifactId>CloudWatchTimerLambda</artifactId>
-            <version>0.0.0</version>
-        </dependency>
-  </code>
+  <li>Depend Maven project on <code>CloudWatchTimerLambda</code>:
+<pre>
+&lt;dependency&gt;
+ &lt;groupId&gt;com.filocomune&lt;/groupId&gt;
+  &lt;artifactId&gt;CloudWatchTimerLambda&lt;/artifactId&gt;
+ &lt;version&gt;0.0.0&lt;/version&gt;
+&lt;/dependency>
+</pre>
  </ol>
  <li>Extend your AWS-Lambda [Handler] Java class from <code>CloudWatchTimerLambda</code>
   <ol>
